@@ -1,0 +1,72 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# ======================
+# FastAPI / Uvicorn
+# ======================
+*.log
+logs/
+uvicorn.log
+
+# ======================
+# Python packaging
+# ======================
+build/
+dist/
+.eggs/
+*.egg-info/
+.installed.cfg
+pip-wheel-metadata/
+
+# ======================
+# Testing
+# ======================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ======================
+# Environment variables
+# ======================
+.env.*
+!.env.example
+
+# ======================
+# Databases
+# ======================
+*.sqlite3
+*.db
+
+# ======================
+# IDEs / Editors
+# ======================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Cache / Temp
+# ======================
+.cache/
+.mypy_cache/
+.ruff_cache/
